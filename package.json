@@ -1,0 +1,12 @@
+{
+  "name": "task-api",
+  "version": "1.0.0",
+  "description": "REST API for managing tasks with validation, filtering and JSON-file persistence",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/api.test.js"
+  },
+  "license": "MIT",
+  "dependencies": { "express": "^4.19.2" }
+}
